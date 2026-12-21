@@ -1,0 +1,6 @@
+{
+  "name": "الأستاذ عطيه الهلباوى المحامي",
+  "description": "نظام إدارة مكتب المحاماة المتكامل لإدارة القضايا الجلسات والموكلين والحسابات والأتعاب",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
